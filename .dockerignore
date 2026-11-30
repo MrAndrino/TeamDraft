@@ -1,0 +1,10 @@
+**/.git
+**/bin
+**/obj
+**/node_modules
+**/dist
+**/.env*
+**/appsettings.Development.json
+**/uploads/photos
+**/*.pem
+**/*.pfx

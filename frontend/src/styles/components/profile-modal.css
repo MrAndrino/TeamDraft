@@ -1,0 +1,218 @@
+.profile-modal {
+  width: min(100%, 31rem);
+}
+
+.profile-modal-heading {
+  display: flex;
+  justify-content: space-between;
+  gap: 1rem;
+  align-items: flex-start;
+  margin-bottom: 1rem;
+}
+
+.profile-modal-heading h2 {
+  margin: 0;
+  font-size: 2rem;
+  line-height: 0.95;
+  letter-spacing: -0.06em;
+}
+
+.profile-back-button {
+  margin: 0 0 0.7rem;
+  padding: 0;
+  border: 0;
+  background: transparent;
+  color: var(--color-primary);
+  font-size: 0.95rem;
+  font-weight: 900;
+  cursor: pointer;
+}
+
+.profile-back-button:hover {
+  text-decoration: underline;
+}
+
+.profile-content-view {
+  animation-duration: 0.26s;
+  animation-timing-function: ease-out;
+  animation-fill-mode: both;
+  will-change: transform, opacity;
+  transform: translateZ(0);
+}
+
+.profile-content-view-forward {
+  animation-name: profileViewFromRight;
+}
+
+.profile-content-view-back {
+  animation-name: profileViewFromLeft;
+}
+
+.profile-form {
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+}
+
+.profile-form-grid {
+  display: grid;
+  gap: 0.75rem;
+}
+
+.profile-form-field {
+  display: flex;
+  flex-direction: column;
+  gap: 0.45rem;
+  color: var(--color-text-soft);
+  font-size: 0.95rem;
+  font-weight: 900;
+}
+
+.profile-form-field input {
+  width: 100%;
+  padding: 0.9rem;
+  border: 0.0625rem solid rgba(235, 235, 235, 0.14);
+  border-radius: var(--radius-md);
+  background: rgba(235, 235, 235, 0.06);
+  color: var(--color-text);
+  font: inherit;
+}
+
+.profile-form-field input:hover {
+  background: rgba(235, 235, 235, 0.085);
+  border-color: rgba(49, 183, 219, 0.42);
+  box-shadow: 0 0.45rem 1.1rem rgba(0, 0, 0, 0.16);
+}
+
+.profile-form-field input:focus {
+  outline: 0.15rem solid rgba(49, 183, 219, 0.34);
+  border-color: var(--color-primary);
+  background: rgba(235, 235, 235, 0.09);
+  box-shadow:
+    0 0 0 0.0625rem rgba(49, 183, 219, 0.18),
+    0 0.6rem 1.4rem rgba(0, 0, 0, 0.18);
+}
+
+.profile-form-actions {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 0.75rem;
+}
+
+.profile-password-panel,
+.profile-photo-panel {
+  display: grid;
+  gap: 1rem;
+}
+
+.profile-password-text,
+.profile-photo-text {
+  margin: 0;
+  color: var(--color-text-soft);
+  font-size: clamp(1rem, 3vw, 1.1rem);
+  font-weight: 800;
+  line-height: 1.45;
+}
+
+.profile-camera-preview {
+  overflow: hidden;
+  border-radius: 1.25rem;
+  border: 0.0625rem solid rgba(49, 183, 219, 0.22);
+  background: rgba(235, 235, 235, 0.055);
+}
+
+.profile-camera-preview video {
+  display: block;
+  width: 100%;
+  min-height: 16rem;
+  max-height: 22rem;
+  object-fit: cover;
+  background: rgba(235, 235, 235, 0.04);
+}
+
+.profile-photo-actions {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 0.65rem;
+}
+
+.profile-confirmation-inline {
+  display: flex;
+  justify-content: center;
+}
+
+.profile-confirmation-card {
+  width: 100%;
+  padding: 1rem;
+  border: 0.0625rem solid rgba(255, 120, 120, 0.18);
+  border-radius: 1.25rem;
+  background:
+    radial-gradient(
+      circle at top right,
+      rgba(255, 80, 80, 0.12),
+      transparent 18rem
+    ),
+    rgba(235, 235, 235, 0.055);
+}
+
+.profile-confirmation-card h3 {
+  margin: 0 0 0.75rem;
+  color: var(--color-text);
+  font-size: 1.45rem;
+  line-height: 1;
+  letter-spacing: -0.04em;
+}
+
+.profile-confirmation-message {
+  margin: 0;
+  color: var(--color-text-soft);
+  font-size: clamp(0.95rem, 3vw, 1.05rem);
+  font-weight: 800;
+  line-height: 1.45;
+}
+
+.profile-confirmation-actions {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 0.75rem;
+  margin-top: 1rem;
+}
+
+@keyframes profileViewFromRight {
+  from {
+    opacity: 0;
+    transform: translateX(1.5rem);
+  }
+
+  to {
+    opacity: 1;
+    transform: translateX(0);
+  }
+}
+
+@keyframes profileViewFromLeft {
+  from {
+    opacity: 0;
+    transform: translateX(-1.5rem);
+  }
+
+  to {
+    opacity: 1;
+    transform: translateX(0);
+  }
+}
+
+@media (min-width: 48rem) {
+  .profile-modal,
+  .team-detail-panel {
+    padding: 1.5rem;
+  }
+
+  .profile-form-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .profile-form-field--full {
+    grid-column: 1 / -1;
+  }
+}

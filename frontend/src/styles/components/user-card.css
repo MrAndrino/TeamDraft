@@ -1,0 +1,209 @@
+.user-card {
+  width: 100%;
+  min-width: 0;
+  padding: 1rem;
+  border: 0.0625rem solid rgba(235, 235, 235, 0.1);
+  border-radius: var(--radius-md);
+  background: rgba(235, 235, 235, 0.055);
+  color: var(--color-text);
+  display: flex;
+  flex-direction: column;
+  gap: 0.9rem;
+  text-align: left;
+}
+
+.user-card--clickable {
+  cursor: pointer;
+  transition:
+    transform 0.16s ease,
+    border-color 0.2s ease,
+    background 0.2s ease,
+    box-shadow 0.2s ease;
+}
+
+.user-card--clickable:hover {
+  transform: translateY(-0.0625rem);
+  border-color: rgba(49, 183, 219, 0.35);
+  background: rgba(235, 235, 235, 0.08);
+  box-shadow: 0 0.75rem 1.75rem rgba(0, 0, 0, 0.2);
+}
+
+.user-card--clickable:active {
+  transform: scale(0.98);
+}
+
+.user-card-header {
+  min-width: 0;
+  display: flex;
+  align-items: center;
+  gap: 0.9rem;
+}
+
+.user-card-photo {
+  flex: 0 0 auto;
+  width: 3.9rem;
+  height: 3.9rem;
+  border: 0.12rem solid rgba(49, 183, 219, 0.75);
+  border-radius: 999rem;
+  object-fit: cover;
+}
+
+.user-card-title {
+  min-width: 0;
+}
+
+.user-card-title h4 {
+  margin: 0;
+  color: var(--color-text);
+  font-size: clamp(1.1rem, 3.8vw, 1.3rem);
+  line-height: 1.1;
+  overflow-wrap: anywhere;
+}
+
+.user-card-studies {
+  margin: 0.25rem 0 0;
+  color: var(--color-text-soft);
+  font-size: clamp(0.9rem, 3vw, 1rem);
+  font-weight: 800;
+  overflow-wrap: anywhere;
+}
+
+.user-card-meta {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.4rem;
+  margin-top: 0.45rem;
+}
+
+.user-card-meta span {
+  padding: 0.28rem 0.55rem;
+  border-radius: 999rem;
+  background: rgba(49, 183, 219, 0.12);
+  color: var(--color-primary);
+  font-size: clamp(0.78rem, 2.6vw, 0.9rem);
+  font-weight: 900;
+}
+
+.user-card-skills {
+  width: 100%;
+  min-width: 0;
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 0.6rem;
+}
+
+.user-card-skill {
+  min-width: 0;
+  padding: 0.65rem;
+  border: 0.0625rem solid rgba(235, 235, 235, 0.08);
+  border-radius: 0.85rem;
+  background: rgba(235, 235, 235, 0.055);
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+}
+
+.user-card-skill-header {
+  min-height: 2.15em;
+  margin-bottom: 0.45rem;
+  color: var(--color-text-soft);
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) auto;
+  gap: 0.45rem;
+  align-items: center;
+  font-size: clamp(0.78rem, 2.6vw, 0.95rem);
+  font-weight: 900;
+  line-height: 1.12;
+  text-align: center;
+}
+
+.user-card-skill-header span:first-child {
+  justify-self: center;
+}
+
+.user-card-skill-header span:last-child {
+  justify-self: end;
+}
+
+.user-card-skill-name {
+  min-width: 0;
+  overflow-wrap: anywhere;
+}
+
+.user-card-skill-value {
+  color: var(--color-primary);
+  line-height: 1;
+}
+
+.user-card-skill-track {
+  width: 100%;
+  height: 0.4rem;
+  overflow: hidden;
+  border-radius: 999rem;
+  background: rgba(235, 235, 235, 0.12);
+}
+
+.user-card-skill-track span {
+  display: block;
+  height: 100%;
+  border-radius: inherit;
+  background: var(--color-primary);
+}
+
+.user-card--compact {
+  padding: 0.85rem;
+}
+
+.user-card--compact .user-card-photo {
+  width: 3.2rem;
+  height: 3.2rem;
+}
+
+.user-card--compact .user-card-title h4 {
+  font-size: clamp(1rem, 3.4vw, 1.15rem);
+}
+
+.user-card--compact .user-card-studies {
+  font-size: clamp(0.85rem, 2.8vw, 0.95rem);
+}
+
+.user-card--compact .user-card-skills {
+  gap: 0.5rem;
+}
+
+.user-card--compact .user-card-skill {
+  padding: 0.55rem;
+}
+
+.user-card--compact .user-card-skill-header {
+  font-size: clamp(0.76rem, 2.4vw, 0.88rem);
+}
+
+.user-card--profile {
+  padding: 1.1rem;
+}
+
+.user-card--profile .user-card-photo {
+  width: 4.2rem;
+  height: 4.2rem;
+}
+
+.user-card--without-skills {
+  gap: 0;
+}
+
+@media (min-width: 75rem) {
+  .user-card {
+    padding: 1.1rem;
+  }
+
+  .user-card-photo {
+    width: 4.1rem;
+    height: 4.1rem;
+  }
+
+  .user-card--profile .user-card-photo {
+    width: 4.6rem;
+    height: 4.6rem;
+  }
+}

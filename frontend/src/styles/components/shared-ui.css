@@ -1,0 +1,249 @@
+.profile-action-button,
+.profile-danger-button,
+.profile-save-button,
+.profile-cancel-button,
+.profile-photo-button,
+.profile-confirmation-cancel,
+.profile-confirmation-danger,
+.users-filter-button {
+  width: 100%;
+  min-width: 0;
+  padding: 0.9rem 0.55rem;
+  border-radius: var(--radius-md);
+  font-size: clamp(0.9rem, 3.4vw, 1.05rem);
+  line-height: 1.15;
+  font-weight: 900;
+  cursor: pointer;
+  transition:
+    transform 0.16s ease,
+    background 0.2s ease,
+    color 0.2s ease,
+    border-color 0.2s ease,
+    box-shadow 0.2s ease,
+    opacity 0.2s ease;
+}
+
+.profile-action-button,
+.profile-save-button,
+.profile-photo-button-primary,
+.profile-photo-button-secondary {
+  border: 0;
+  background: var(--color-primary);
+  color: var(--color-dark-text);
+}
+
+.profile-cancel-button,
+.profile-confirmation-cancel,
+.profile-photo-button-cancel,
+.users-filter-button {
+  border: 0.0625rem solid rgba(235, 235, 235, 0.14);
+  background: rgba(235, 235, 235, 0.06);
+  color: var(--color-text-soft);
+}
+
+.profile-danger-button,
+.profile-confirmation-danger,
+.profile-photo-button-danger {
+  border: 0.0625rem solid rgba(255, 120, 120, 0.35);
+  background: rgba(255, 80, 80, 0.11);
+  color: #ffb4b4;
+}
+
+.profile-action-button:hover,
+.profile-save-button:hover,
+.profile-photo-button-primary:hover,
+.profile-photo-button-secondary:hover {
+  background: var(--color-primary-hover);
+  box-shadow: 0 0.65rem 1.5rem rgba(0, 0, 0, 0.22);
+  transform: translateY(-0.0625rem);
+}
+
+.profile-cancel-button:hover,
+.profile-confirmation-cancel:hover,
+.profile-photo-button-cancel:hover,
+.users-filter-button:hover {
+  background: rgba(235, 235, 235, 0.1);
+  color: var(--color-text);
+  border-color: rgba(49, 183, 219, 0.35);
+  box-shadow: 0 0.65rem 1.5rem rgba(0, 0, 0, 0.22);
+  transform: translateY(-0.0625rem);
+}
+
+.profile-danger-button:hover:not(:disabled),
+.profile-confirmation-danger:hover:not(:disabled),
+.profile-photo-button-danger:hover:not(:disabled) {
+  background: rgba(255, 80, 80, 0.18);
+  border-color: rgba(255, 120, 120, 0.6);
+  box-shadow: 0 0.65rem 1.5rem rgba(0, 0, 0, 0.22);
+  transform: translateY(-0.0625rem);
+}
+
+.profile-action-button:active,
+.profile-danger-button:active:not(:disabled),
+.profile-save-button:active,
+.profile-cancel-button:active,
+.profile-photo-button:active,
+.profile-confirmation-cancel:active,
+.profile-confirmation-danger:active:not(:disabled),
+.users-filter-button:active {
+  transform: scale(0.97);
+}
+
+.profile-action-button:disabled,
+.profile-danger-button:disabled,
+.profile-save-button:disabled,
+.profile-cancel-button:disabled,
+.profile-photo-button:disabled,
+.profile-photo-button:has(input:disabled),
+.profile-confirmation-cancel:disabled,
+.profile-confirmation-danger:disabled {
+  opacity: 0.6;
+  cursor: not-allowed;
+  box-shadow: none;
+  transform: none;
+}
+
+.profile-danger-button:disabled {
+  opacity: 0.42;
+}
+
+.profile-photo-button {
+  min-height: 3rem;
+  display: grid;
+  place-items: center;
+  text-align: center;
+}
+
+.profile-photo-button input {
+  display: none;
+}
+
+.profile-modal-close,
+.team-detail-close {
+  flex: 0 0 auto;
+  width: 2.35rem;
+  height: 2.35rem;
+  padding: 0;
+  border: 0.0625rem solid rgba(235, 235, 235, 0.14);
+  border-radius: 999rem;
+  background: rgba(235, 235, 235, 0.06);
+  color: var(--color-text);
+  display: grid;
+  place-items: center;
+  font-size: 1.45rem;
+  line-height: 1;
+  font-weight: 900;
+  cursor: pointer;
+  transition:
+    transform 0.16s ease,
+    background 0.2s ease,
+    color 0.2s ease,
+    border-color 0.2s ease,
+    box-shadow 0.2s ease,
+    opacity 0.2s ease;
+}
+
+.profile-modal-close:hover,
+.team-detail-close:hover {
+  background: rgba(235, 235, 235, 0.1);
+  border-color: rgba(49, 183, 219, 0.35);
+  box-shadow: 0 0.65rem 1.5rem rgba(0, 0, 0, 0.22);
+  transform: translateY(-0.0625rem);
+}
+
+.profile-modal-close:active,
+.team-detail-close:active {
+  transform: scale(0.97);
+}
+
+@media (min-width: 75rem) {
+  .profile-action-button,
+  .profile-danger-button,
+  .profile-save-button,
+  .profile-cancel-button,
+  .profile-photo-button,
+  .profile-confirmation-cancel,
+  .profile-confirmation-danger {
+    padding: 1rem 0.7rem;
+    font-size: 1.05rem;
+  }
+}
+
+.pagination {
+  margin-top: 1rem;
+  padding: 0.85rem;
+  border: 0.0625rem solid rgba(235, 235, 235, 0.1);
+  border-radius: 1rem;
+  background: rgba(235, 235, 235, 0.045);
+  display: grid;
+  gap: 0.75rem;
+}
+
+.pagination-info,
+.pagination-page {
+  margin: 0;
+  color: var(--color-text-soft);
+  font-size: 0.9rem;
+  font-weight: 900;
+  text-align: center;
+}
+
+.pagination-actions {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.65rem;
+}
+
+.pagination-button {
+  width: 2.35rem;
+  height: 2.35rem;
+  min-width: 2.35rem;
+  padding: 0;
+  border: 0.0625rem solid rgba(235, 235, 235, 0.14);
+  border-radius: 999rem;
+  background: rgba(235, 235, 235, 0.06);
+  color: var(--color-text);
+  display: grid;
+  place-items: center;
+  font-size: 1.15rem;
+  line-height: 1;
+  font-weight: 900;
+  cursor: pointer;
+  transition:
+    transform 0.16s ease,
+    background 0.2s ease,
+    border-color 0.2s ease,
+    opacity 0.2s ease;
+}
+
+.pagination-button:hover:not(:disabled) {
+  background: rgba(235, 235, 235, 0.1);
+  border-color: rgba(49, 183, 219, 0.35);
+  transform: translateY(-0.0625rem);
+}
+
+.pagination-button:active:not(:disabled) {
+  transform: scale(0.97);
+}
+
+.pagination-button:disabled {
+  opacity: 0.55;
+  cursor: not-allowed;
+  transform: none;
+}
+
+@media (min-width: 48rem) {
+  .pagination {
+    grid-template-columns: auto 1fr;
+    align-items: center;
+  }
+
+  .pagination-info {
+    text-align: left;
+  }
+
+  .pagination-actions {
+    justify-content: flex-end;
+  }
+}
