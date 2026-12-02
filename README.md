@@ -8,6 +8,26 @@ TeamDraft originated as my final project for the Web Application Development voc
 
 The application was deployed and used in a real corporate event involving approximately 50 concurrent users. This portfolio edition runs locally without paid hosting or external cloud services.
 
+## Screenshots
+
+Spanish-language interface. Screenshots show fictional users in the local edition; carousel images preserve the original project context.
+
+| Participant selection | Latest pick display |
+| --- | --- |
+| [![Participant selection](docs/screenshots/draft.png)](docs/screenshots/draft.png) | [![Latest pick display](docs/screenshots/display.png)](docs/screenshots/display.png) |
+
+| User management | Team details |
+| --- | --- |
+| [![User management](docs/screenshots/users.png)](docs/screenshots/users.png) | [![Team details](docs/screenshots/teams.png)](docs/screenshots/teams.png) |
+
+| Event administration | User profile |
+| --- | --- |
+| [![Event administration](docs/screenshots/system.png)](docs/screenshots/system.png) | [![User profile](docs/screenshots/profile.png)](docs/screenshots/profile.png) |
+
+| Sign in | Registration |
+| --- | --- |
+| [![Sign in](docs/screenshots/login.png)](docs/screenshots/login.png) | [![Registration](docs/screenshots/register.png)](docs/screenshots/register.png) |
+
 ## Features
 
 - Registration as a participant or team leader, with profile photos and skill ratings.

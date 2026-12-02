@@ -8,6 +8,26 @@ TeamDraft nació como mi proyecto final del ciclo de Desarrollo de Aplicaciones 
 
 La aplicación se desplegó y utilizó en un evento empresarial real con aproximadamente 50 usuarios simultáneos. Esta edición de portfolio puede ejecutarse en local sin contratar alojamiento ni depender de servicios externos.
 
+## Capturas de pantalla
+
+Interfaz en español. Las capturas muestran usuarios ficticios de la edición local; las imágenes del carrusel conservan el contexto original del proyecto.
+
+| Selección de participantes | Display de última elección |
+| --- | --- |
+| [![Selección de participantes](docs/screenshots/draft.png)](docs/screenshots/draft.png) | [![Display de última elección](docs/screenshots/display.png)](docs/screenshots/display.png) |
+
+| Gestión de usuarios | Detalle de equipo |
+| --- | --- |
+| [![Gestión de usuarios](docs/screenshots/users.png)](docs/screenshots/users.png) | [![Detalle de equipo](docs/screenshots/teams.png)](docs/screenshots/teams.png) |
+
+| Administración del evento | Perfil de usuario |
+| --- | --- |
+| [![Administración del evento](docs/screenshots/system.png)](docs/screenshots/system.png) | [![Perfil de usuario](docs/screenshots/profile.png)](docs/screenshots/profile.png) |
+
+| Inicio de sesión | Registro |
+| --- | --- |
+| [![Inicio de sesión](docs/screenshots/login.png)](docs/screenshots/login.png) | [![Registro](docs/screenshots/register.png)](docs/screenshots/register.png) |
+
 ## Funcionalidades
 
 - Registro como participante o líder, con fotografía de perfil y valoración de habilidades.
